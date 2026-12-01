@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="422" viewBox="0 0 760 422" role="img" aria-labelledby="title desc">
+  <title id="title">Trial 3 · Decode throughput with MTP</title>
+  <desc id="desc">Long narration, Zero-update baseline: 117.12 off, 184.35 on, 1.57 times, N=1 per mode; Long narration, Update 50: 117.04 off, 185.72 on, 1.59 times, N=1 per mode; Reserved-token routing, Zero-update baseline: 112.60 off, 167.52 on, 1.49 times, N=6 per mode; Reserved-token routing, Update 50: 99.13 off, 62.14 on, 0.63 times, N=6 per mode. Means only, zero-based axes.</desc>
+  <rect x=".5" y=".5" width="759" height="421" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#172b3e">
+    <text x="22" y="30" font-size="17" font-weight="700" fill="#172b3e" text-anchor="start">Trial 3 · Decode throughput with MTP</text>
+    <text x="22" y="50" font-size="11" font-weight="400" fill="#475569" text-anchor="start">RTX 4090 GPU · LiteRT-LM 0.19.2 SDK · mean tokens/s</text>
+    <rect x="515" y="64" width="12.00" height="12" rx="2" fill="#8494a8"/>
+    <text x="533" y="74" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">MTP off</text>
+    <rect x="623" y="64" width="12.00" height="12" rx="2" fill="#176b80"/>
+    <text x="641" y="74" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">MTP on</text>
+    <text x="22" y="96" font-size="14" font-weight="700" fill="#172b3e" text-anchor="start">Long narration</text>
+    <text x="735" y="96" font-size="10" font-weight="400" fill="#475569" text-anchor="end">N = 1 per package/mode</text>
+    <line x1="205" y1="106" x2="205" y2="201" stroke="#d5dee8"/>
+    <text x="205" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">0</text>
+    <line x1="301.25" y1="106" x2="301.25" y2="201" stroke="#d5dee8"/>
+    <text x="301.25" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">50</text>
+    <line x1="397.5" y1="106" x2="397.5" y2="201" stroke="#d5dee8"/>
+    <text x="397.5" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">100</text>
+    <line x1="493.75" y1="106" x2="493.75" y2="201" stroke="#d5dee8"/>
+    <text x="493.75" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">150</text>
+    <line x1="590" y1="106" x2="590" y2="201" stroke="#d5dee8"/>
+    <text x="590" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">200</text>
+    <text x="22" y="133" font-size="12" font-weight="600" fill="#172b3e" text-anchor="start">Zero-update baseline</text>
+    <rect x="205" y="112" width="225.45" height="15" rx="2" fill="#8494a8"/>
+    <text x="438.4464182078856" y="124" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">117.12</text>
+    <rect x="205" y="130" width="354.87" height="15" rx="2" fill="#176b80"/>
+    <text x="567.8692703655813" y="142" font-size="11" font-weight="700" fill="#172b3e" text-anchor="start">184.35</text>
+    <text x="735" y="124" font-size="16" font-weight="700" fill="#176b80" text-anchor="end">1.57×</text>
+    <text x="735" y="140" font-size="10" font-weight="400" fill="#475569" text-anchor="end">+57.4%</text>
+    <text x="22" y="178" font-size="12" font-weight="600" fill="#172b3e" text-anchor="start">Update 50</text>
+    <rect x="205" y="157" width="225.29" height="15" rx="2" fill="#8494a8"/>
+    <text x="438.2942801563139" y="169" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">117.04</text>
+    <rect x="205" y="175" width="357.52" height="15" rx="2" fill="#176b80"/>
+    <text x="570.5155250619287" y="187" font-size="11" font-weight="700" fill="#172b3e" text-anchor="start">185.72</text>
+    <text x="735" y="169" font-size="16" font-weight="700" fill="#176b80" text-anchor="end">1.59×</text>
+    <text x="735" y="185" font-size="10" font-weight="400" fill="#475569" text-anchor="end">+58.7%</text>
+    <text x="22" y="242" font-size="14" font-weight="700" fill="#172b3e" text-anchor="start">Reserved-token routing</text>
+    <text x="735" y="242" font-size="10" font-weight="400" fill="#475569" text-anchor="end">N = 6 per package/mode</text>
+    <line x1="205" y1="252" x2="205" y2="347" stroke="#d5dee8"/>
+    <text x="205" y="362" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">0</text>
+    <line x1="301.25" y1="252" x2="301.25" y2="347" stroke="#d5dee8"/>
+    <text x="301.25" y="362" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">50</text>
+    <line x1="397.5" y1="252" x2="397.5" y2="347" stroke="#d5dee8"/>
+    <text x="397.5" y="362" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">100</text>
+    <line x1="493.75" y1="252" x2="493.75" y2="347" stroke="#d5dee8"/>
+    <text x="493.75" y="362" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">150</text>
+    <line x1="590" y1="252" x2="590" y2="347" stroke="#d5dee8"/>
+    <text x="590" y="362" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">200</text>
+    <text x="22" y="279" font-size="12" font-weight="600" fill="#172b3e" text-anchor="start">Zero-update baseline</text>
+    <rect x="205" y="258" width="216.75" height="15" rx="2" fill="#8494a8"/>
+    <text x="429.7458328941731" y="270" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">112.60</text>
+    <rect x="205" y="276" width="322.48" height="15" rx="2" fill="#176b80"/>
+    <text x="535.4819257319457" y="288" font-size="11" font-weight="700" fill="#172b3e" text-anchor="start">167.52</text>
+    <text x="735" y="270" font-size="16" font-weight="700" fill="#176b80" text-anchor="end">1.49×</text>
+    <text x="735" y="286" font-size="10" font-weight="400" fill="#475569" text-anchor="end">+48.8%</text>
+    <text x="22" y="324" font-size="12" font-weight="600" fill="#172b3e" text-anchor="start">Update 50</text>
+    <rect x="205" y="303" width="190.83" height="15" rx="2" fill="#8494a8"/>
+    <text x="403.83283626165655" y="315" font-size="11" font-weight="400" fill="#172b3e" text-anchor="start">99.13</text>
+    <rect x="205" y="321" width="119.62" height="15" rx="2" fill="#176b80"/>
+    <text x="332.62368990125293" y="333" font-size="11" font-weight="700" fill="#172b3e" text-anchor="start">62.14</text>
+    <text x="735" y="315" font-size="16" font-weight="700" fill="#172b3e" text-anchor="end">0.63×</text>
+    <text x="735" y="331" font-size="10" font-weight="400" fill="#475569" text-anchor="end">-37.3%</text>
+    <text x="22" y="389" font-size="10" font-weight="400" fill="#475569" text-anchor="start">Means only; no ranges available · single-case narration · routing uses six training requests</text>
+    <text x="22" y="406" font-size="10" font-weight="400" fill="#475569" text-anchor="start">MTP can slow short routing completions. Full benchmark results are in the table.</text>
+  </g>
+</svg>

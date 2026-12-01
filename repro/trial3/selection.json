@@ -1,0 +1,417 @@
+{
+  "source_revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "source_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "source_blob_sha": "7a7b26c5f2dfbbf213f3e67d2dd0727e1af545aa",
+  "source_license": "CC-BY-3.0",
+  "control_token": "<unused100>",
+  "control_token_id": 256012,
+  "eot_id": 106,
+  "initialization_phrase": "JSON routing only",
+  "seed": 17026,
+  "selected": [
+    {
+      "p": "val",
+      "i": 2167,
+      "c": "weather",
+      "request_sha256": "50a29ed21ae5c0250e2aaf06ea2e0aaccab5735d229e9c93b146f4ecdeb7dfae"
+    },
+    {
+      "p": "val",
+      "i": 2172,
+      "c": "weather",
+      "request_sha256": "f1edd9d8afd2b778fae43f0ad41bb5920acd486c52b82fb02db2cdc171712fcc"
+    },
+    {
+      "p": "val",
+      "i": 2164,
+      "c": "weather",
+      "request_sha256": "60d581f31f6e43218ad4b254d63cb79e51a57c738037f525e11b6d7ae9cf4916"
+    },
+    {
+      "p": "val",
+      "i": 2161,
+      "c": "weather",
+      "request_sha256": "0d27bc939f5935da69f4d515eef8bc437df8fb575f453e119f96d5cd83fd8fed"
+    },
+    {
+      "p": "val",
+      "i": 2166,
+      "c": "weather",
+      "request_sha256": "f30806137c27fb518770a85fddaf69ff8cb4867cf294eac4e8e270ac7c2689b3"
+    },
+    {
+      "p": "val",
+      "i": 2174,
+      "c": "weather",
+      "request_sha256": "48bab8a58c55387767a52b3d43cf20d0c84debdac769868837ff0035c4ebfc11"
+    },
+    {
+      "p": "val",
+      "i": 2175,
+      "c": "weather",
+      "request_sha256": "3ced5d647cc20d18e0008232c239acc32d73925ceb144bd6c02828f6dfdf200f"
+    },
+    {
+      "p": "val",
+      "i": 2165,
+      "c": "weather",
+      "request_sha256": "b65abf25a42bf60a9aa50c264b4302e6dc6a3cd080274785ec617a2216d73083"
+    },
+    {
+      "p": "val",
+      "i": 2163,
+      "c": "weather",
+      "request_sha256": "f73dffb6fcf1e4ff59896ff91ec189bd37b3f44882adc1a9c539164478302708"
+    },
+    {
+      "p": "val",
+      "i": 1477,
+      "c": "alarm",
+      "request_sha256": "127cf61b943f95d84a0bdab291f484c63116d5c687181629f3bf3a0d4088c98b"
+    },
+    {
+      "p": "val",
+      "i": 1466,
+      "c": "alarm",
+      "request_sha256": "08ea2d5cc96f8a2221884e078da354ea9fc1c97ae8949a01cb9b97280e5a6ced"
+    },
+    {
+      "p": "val",
+      "i": 1460,
+      "c": "alarm",
+      "request_sha256": "0af5cab318b5a9ec8704550ab46eb3dae08d478c19b6805ad9162fb48af7a4e8"
+    },
+    {
+      "p": "val",
+      "i": 1462,
+      "c": "alarm",
+      "request_sha256": "b5c096238577891b308c0cc298486c7ed37cc02aa3e697970e111c77d26a633b"
+    },
+    {
+      "p": "val",
+      "i": 1463,
+      "c": "alarm",
+      "request_sha256": "af0dd23176cc517f53ae2ae31598057c3d56f506c43b4d02414b206207df6f4b"
+    },
+    {
+      "p": "val",
+      "i": 1464,
+      "c": "alarm",
+      "request_sha256": "e30e748f924cd5678e425adf80fda4145477c3d8a2e8c162326741b6cffd1e49"
+    },
+    {
+      "p": "val",
+      "i": 1468,
+      "c": "alarm",
+      "request_sha256": "db17217ae8dbd4955f38ce8e7c23ffa6a61a658514e5fc891354d3d3e0902ff5"
+    },
+    {
+      "p": "val",
+      "i": 1475,
+      "c": "alarm",
+      "request_sha256": "786313ee75d1b5ebf2990847fd51d74f6dfe690bfa7d03b23898ccbd87cbfaba"
+    },
+    {
+      "p": "val",
+      "i": 1479,
+      "c": "alarm",
+      "request_sha256": "cab503687ce1fa62a83c2e397c294b76b5dd9ae56418a0f8c979aaa718a5152e"
+    },
+    {
+      "p": "val",
+      "i": 3,
+      "c": "translate",
+      "request_sha256": "c89107a0c50c33b32ca6ab71fd2483a72a1000f435eb7dc9415daf9b0b5e99f5"
+    },
+    {
+      "p": "val",
+      "i": 10,
+      "c": "translate",
+      "request_sha256": "b71947fa81dc4fa03ff82cfb1670f7099d0f7a5048fc516d1551d41111e1d7da"
+    },
+    {
+      "p": "val",
+      "i": 6,
+      "c": "translate",
+      "request_sha256": "973d70cf3736a5935e44ebe240b5fc7434c0b163e09e4b72c6a16f15b26f6373"
+    },
+    {
+      "p": "val",
+      "i": 2,
+      "c": "translate",
+      "request_sha256": "3d133cb2ec625ccb8df72dcf92189423d15bce54766f3bb4e81445bc7a9ec8be"
+    },
+    {
+      "p": "val",
+      "i": 17,
+      "c": "translate",
+      "request_sha256": "10da1e2525a532e24a7135ad05f5814da62d4e9824e62bbe89a565e257502fa8"
+    },
+    {
+      "p": "val",
+      "i": 16,
+      "c": "translate",
+      "request_sha256": "1e50b5810efa62d69483ba20fc2f860ca2634497ce4e46e7c3949de73aee556e"
+    },
+    {
+      "p": "val",
+      "i": 11,
+      "c": "translate",
+      "request_sha256": "098371aa592a940fca4e6e979bf150e31b08391d6f77e58090f01276e5b73d29"
+    },
+    {
+      "p": "val",
+      "i": 7,
+      "c": "translate",
+      "request_sha256": "ea9ad53054acd3e5f96663f74ea5350cd71962e3e375713503aff475ce431818"
+    },
+    {
+      "p": "val",
+      "i": 19,
+      "c": "translate",
+      "request_sha256": "902eb6b774f564a6507b2b6d75f1503600f1431a994472392d69407e56fd735e"
+    },
+    {
+      "p": "val",
+      "i": 13,
+      "c": "translate",
+      "request_sha256": "b445df2ecd64cf4579d8ae1f37c9d69c7eaef2dbfd7c5485a2cb1d9ef82d4579"
+    },
+    {
+      "p": "val",
+      "i": 1164,
+      "c": "calculator",
+      "request_sha256": "6e4750aa65d24b61dd8d4ff7a4e4222710801544fffebc0013b5d6e862165e32"
+    },
+    {
+      "p": "val",
+      "i": 1165,
+      "c": "calculator",
+      "request_sha256": "1e19e8dbd3f7d1ef632d0dee40e3b858ef512a6f198e9abba972a74891eed420"
+    },
+    {
+      "p": "val",
+      "i": 1172,
+      "c": "calculator",
+      "request_sha256": "bb939137fd517e01358ba04e5492c566aa19f4a2f2f5a82ea0b083e727d6df97"
+    },
+    {
+      "p": "val",
+      "i": 1171,
+      "c": "calculator",
+      "request_sha256": "6aaed78f6f1e2b93878d1937b19962510274435a26b5b8ff9b90e11156268b01"
+    },
+    {
+      "p": "val",
+      "i": 1161,
+      "c": "calculator",
+      "request_sha256": "b40ea5bd6c1f651f4f00cfa0964e38f2ce722fb9d1b20fd0b03306853fcda2fc"
+    },
+    {
+      "p": "val",
+      "i": 1163,
+      "c": "calculator",
+      "request_sha256": "35637edbeb869bb1e4ddbe957cb93fa9a1e7a5cf8e488312c0b91b613ff45b7e"
+    },
+    {
+      "p": "val",
+      "i": 1166,
+      "c": "calculator",
+      "request_sha256": "02a70fb4d089a55f4406a13c9737d6d5964e934e490b30839c6abcf197d75f5b"
+    },
+    {
+      "p": "val",
+      "i": 1174,
+      "c": "calculator",
+      "request_sha256": "090c0226f06aae987ad7eb969a2ece922a6b2f7df5b8129d1ca984a5819a0b32"
+    },
+    {
+      "p": "val",
+      "i": 1178,
+      "c": "calculator",
+      "request_sha256": "2fe2e51d2d5941268e1e6b3fd9b54066e19fc70f29b28941ad574dc9650971da"
+    },
+    {
+      "p": "val",
+      "i": 1160,
+      "c": "calculator",
+      "request_sha256": "cd7bd6353c2a6447a391240699b9cbc283a0faeac7d1d3fa130958a8c1ef3e7d"
+    },
+    {
+      "p": "val",
+      "i": 499,
+      "c": "restaurant_reservation",
+      "request_sha256": "3a6da1b175da667b145ed6502f72d5b24fdc279620bb31d054df00e221863b30"
+    },
+    {
+      "p": "val",
+      "i": 488,
+      "c": "restaurant_reservation",
+      "request_sha256": "995ecf43c9f56aa3e4f9b3ea2e869c43ce9527a5eae8f44603c7a44c5b1b22f9"
+    },
+    {
+      "p": "val",
+      "i": 481,
+      "c": "restaurant_reservation",
+      "request_sha256": "c916949fb808f44d4c6c11c4cad0c3b033b79e594992485900111558e3cd84db"
+    },
+    {
+      "p": "val",
+      "i": 492,
+      "c": "restaurant_reservation",
+      "request_sha256": "37901f1cf4583a85a822e0983f0c375d707c1fae65ad546aaa27d44e239d5baf"
+    },
+    {
+      "p": "val",
+      "i": 485,
+      "c": "restaurant_reservation",
+      "request_sha256": "688ea7b97778a6ac07353541e1340612719a740b74f3081af6aac7acb04495dc"
+    },
+    {
+      "p": "val",
+      "i": 483,
+      "c": "restaurant_reservation",
+      "request_sha256": "8400fb2349edf5f64268abcce82d3624d787f68b63b0ec49950db5f42192f89f"
+    },
+    {
+      "p": "val",
+      "i": 496,
+      "c": "restaurant_reservation",
+      "request_sha256": "7b38eeb8bf6adea4b80713831fd495ca7547a718a40131fd3f53de01fb2013e7"
+    },
+    {
+      "p": "val",
+      "i": 484,
+      "c": "restaurant_reservation",
+      "request_sha256": "b9809f757d9fc4c6216aa9cd2587fba31375d16b5a5952bbc05dfd57923b5f94"
+    },
+    {
+      "p": "val",
+      "i": 2625,
+      "c": "play_music",
+      "request_sha256": "326f07ec01e8c92f7d8d7469bbfd5ee5fec813c873363836b6d62e0a6ae94d96"
+    },
+    {
+      "p": "val",
+      "i": 2627,
+      "c": "play_music",
+      "request_sha256": "bc4d0ae086247bc7f30feed0b1688314c3d471b5da2c89832b72a73f04220336"
+    },
+    {
+      "p": "val",
+      "i": 2639,
+      "c": "play_music",
+      "request_sha256": "58da57c289993436a98d1097b27f95675707a6622fa41d597deec903912329d9"
+    },
+    {
+      "p": "val",
+      "i": 2624,
+      "c": "play_music",
+      "request_sha256": "f1d5117ce9b93ccbeb237a9d8834a0d7438074ea95dad53d1d1694f00207a9e6"
+    },
+    {
+      "p": "val",
+      "i": 2629,
+      "c": "play_music",
+      "request_sha256": "d98fe8db80ec5d0d36744e373a328d863b781155ea62450686f9e70329d2796d"
+    },
+    {
+      "p": "val",
+      "i": 2637,
+      "c": "play_music",
+      "request_sha256": "08c754fe80f0d55dc784072ddef835ee1509954906f0bc96cfd8d1f5a3616a79"
+    },
+    {
+      "p": "val",
+      "i": 2623,
+      "c": "play_music",
+      "request_sha256": "1717f4b0ed1a4bef8358c86777d9464f2d76a6231f5bd5c5a53b05a01ab9bdd8"
+    },
+    {
+      "p": "val",
+      "i": 2620,
+      "c": "play_music",
+      "request_sha256": "335e5bf10cbd58d4b7b79b0cdc03d3e6af610d15ff9aa0e3f80338030be7ba36"
+    },
+    {
+      "p": "val",
+      "i": 2638,
+      "c": "play_music",
+      "request_sha256": "a648c74d0dc53270d700ff8de55ac7a7d4b8254cf00129cd092f987515600277"
+    },
+    {
+      "p": "val",
+      "i": 2630,
+      "c": "play_music",
+      "request_sha256": "1fcd377440ba996eb2f7e4145b4170fc62e14f431ce3634a7101fe7388d2f5d9"
+    },
+    {
+      "p": "train",
+      "i": 10801,
+      "c": "weather",
+      "request_sha256": "30ee451ded06ff1ae26ed5a350f504ef3cc6c57eaffce7aeac5449f3f7bb25b6"
+    },
+    {
+      "p": "train",
+      "i": 7307,
+      "c": "alarm",
+      "request_sha256": "e969c241a75243bdaec6b20e2b400791e3343c26cfc5963b2795efc7fc5aa727"
+    },
+    {
+      "p": "train",
+      "i": 8,
+      "c": "translate",
+      "request_sha256": "6da48192fde9efb22a2a148f7cd356c42563fa646d656215fd8d88a12ed2390a"
+    },
+    {
+      "p": "train",
+      "i": 5806,
+      "c": "calculator",
+      "request_sha256": "79fb8293ea55b7ea089750b2a0ed3b32c3c143e344cd71bd28df99323380bf3e"
+    },
+    {
+      "p": "train",
+      "i": 2407,
+      "c": "restaurant_reservation",
+      "request_sha256": "bb3f9d3888d8826ca0a3ed8fb77838811f6458d41ff4c52c75686d0cd4fb998b"
+    },
+    {
+      "p": "train",
+      "i": 13121,
+      "c": "play_music",
+      "request_sha256": "fd651d2eaacc35ea828d4ecf5c7e403b56d05714e415dbd2ba694252b04c8e55"
+    },
+    {
+      "p": "val",
+      "i": 487,
+      "c": "restaurant_reservation",
+      "request_sha256": "4683e1c707d171e2281f5027240acb1d143318c11b1454b52991a53c8d38aea3"
+    },
+    {
+      "p": "val",
+      "i": 493,
+      "c": "restaurant_reservation",
+      "request_sha256": "9a308c3b72b86642c49717c6e20c9475deee9a37d3498ce96aaccf9fe1437daa"
+    },
+    {
+      "p": "val",
+      "i": 2170,
+      "c": "weather",
+      "request_sha256": "46f52142340019f5a942270911bae4a39d66054d780cda631a1c15d86d84dbea"
+    },
+    {
+      "p": "val",
+      "i": 1470,
+      "c": "alarm",
+      "request_sha256": "aacff0d4b424f51752110907b24612f8a71e51302c00d5adf6c5f2afcb1d98ec"
+    }
+  ],
+  "training_panel_ids": {
+    "alarm": "clinc150-train-07307-routing",
+    "calculator": "clinc150-train-05806-routing",
+    "play_music": "clinc150-train-13121-routing",
+    "restaurant_reservation": "clinc150-train-02407-routing",
+    "translate": "clinc150-train-00008-routing",
+    "weather": "clinc150-train-10801-routing"
+  }
+}
