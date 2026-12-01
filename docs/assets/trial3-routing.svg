@@ -1,20 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="425" viewBox="0 0 760 425" role="img" aria-labelledby="title desc">
 <title id="title">Trial 3 · Behavioral control-token routing</title>
-<desc id="desc">Update 50 development versus frozen final test. Baseline zero on all metrics. Final test 180/180 initiation, 178/180 schema, 159/180 known code, 129/180 exact.</desc>
-<rect x=".5" y=".5" width="759" height="347" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<desc id="desc">Matched zero-update control: 0/60 development and 0/180 final test for each metric. Update 50: JSON initiation 60/60 and 180/180; correct schema 59/60 and 178/180; recognized code 51/60 and 159/180; exact classification 33/60 and 129/180. Zero-value markers are at the axis origin, not nonzero bars.</desc>
+<rect x=".5" y=".5" width="759" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#172b3e">
-<text x="22" y="30" font-size="17" font-weight="700">Trial 3 · Behavioral control-token routing</text>
-<text x="22" y="50" font-size="11" fill="#475569">Update 50 · native GPU · thinking, tools and MTP off</text>
-<rect x="350" y="65" width="12" height="12" rx="2" fill="#8494a8"/><text x="368" y="75" font-size="11">Development (N=60)</text>
-<rect x="550" y="65" width="12" height="12" rx="2" fill="#176b80"/><text x="568" y="75" font-size="11">Final test (N=180)</text>
-<line x1="190" y1="94" x2="190" y2="286" stroke="#d5dee8"/><text x="190" y="301" font-size="10" fill="#475569" text-anchor="middle">0%</text>
-<line x1="295" y1="94" x2="295" y2="286" stroke="#d5dee8"/><text x="295" y="301" font-size="10" fill="#475569" text-anchor="middle">25%</text>
-<line x1="400" y1="94" x2="400" y2="286" stroke="#d5dee8"/><text x="400" y="301" font-size="10" fill="#475569" text-anchor="middle">50%</text>
-<line x1="505" y1="94" x2="505" y2="286" stroke="#d5dee8"/><text x="505" y="301" font-size="10" fill="#475569" text-anchor="middle">75%</text>
-<line x1="610" y1="94" x2="610" y2="286" stroke="#d5dee8"/><text x="610" y="301" font-size="10" fill="#475569" text-anchor="middle">100%</text>
-<text x="22" y="123" font-size="12" font-weight="600">JSON initiation</text><rect x="190" y="103" width="420.00" height="15" rx="2" fill="#8494a8"/><text x="618" y="115" font-size="11">100.0% (60/60)</text><rect x="190" y="121" width="420.00" height="15" rx="2" fill="#176b80"/><text x="618" y="133" font-size="11">100.0% (180/180)</text>
-<text x="22" y="169" font-size="12" font-weight="600">Correct schema</text><rect x="190" y="149" width="413.00" height="15" rx="2" fill="#8494a8"/><text x="611" y="161" font-size="11">98.3% (59/60)</text><rect x="190" y="167" width="415.33" height="15" rx="2" fill="#176b80"/><text x="613.3333333333333" y="179" font-size="11">98.9% (178/180)</text>
-<text x="22" y="215" font-size="12" font-weight="600">Recognized code</text><rect x="190" y="195" width="357.00" height="15" rx="2" fill="#8494a8"/><text x="555" y="207" font-size="11">85.0% (51/60)</text><rect x="190" y="213" width="371.00" height="15" rx="2" fill="#176b80"/><text x="569" y="225" font-size="11">88.3% (159/180)</text>
-<text x="22" y="261" font-size="12" font-weight="600">Exact classification</text><rect x="190" y="241" width="231.00" height="15" rx="2" fill="#8494a8"/><text x="429" y="253" font-size="11">55.0% (33/60)</text><rect x="190" y="259" width="301.00" height="15" rx="2" fill="#176b80"/><text x="499" y="271" font-size="11">71.7% (129/180)</text>
-<text x="22" y="329" font-size="11" fill="#475569">Zero-update baseline: 0% on all metrics in both panels · six balanced intents</text>
+<text x="22" y="30" font-size="17" fill="#172b3e" font-weight="700" text-anchor="start">Trial 3 · Behavioral control-token routing</text>
+<text x="22" y="50" font-size="11" fill="#475569" font-weight="400" text-anchor="start">Matched update 0 versus update 50 · native GPU · thinking, tools and MTP off</text>
+<line x1="27" y1="65" x2="27" y2="77" stroke="#57758c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="39" y="75" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">Update 0 (both splits)</text>
+<rect x="260" y="65" width="12.00" height="12" rx="2" fill="#8494a8"/>
+<text x="278" y="75" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">Update 50 · development (N=60)</text>
+<rect x="520" y="65" width="12.00" height="12" rx="2" fill="#176b80"/>
+<text x="538" y="75" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">Update 50 · final test (N=180)</text>
+<line x1="190" y1="94" x2="190" y2="357" stroke="#d5dee8"/>
+<text x="190" y="373" font-size="10" fill="#475569" font-weight="400" text-anchor="middle">0%</text>
+<line x1="295" y1="94" x2="295" y2="357" stroke="#d5dee8"/>
+<text x="295" y="373" font-size="10" fill="#475569" font-weight="400" text-anchor="middle">25%</text>
+<line x1="400" y1="94" x2="400" y2="357" stroke="#d5dee8"/>
+<text x="400" y="373" font-size="10" fill="#475569" font-weight="400" text-anchor="middle">50%</text>
+<line x1="505" y1="94" x2="505" y2="357" stroke="#d5dee8"/>
+<text x="505" y="373" font-size="10" fill="#475569" font-weight="400" text-anchor="middle">75%</text>
+<line x1="610" y1="94" x2="610" y2="357" stroke="#d5dee8"/>
+<text x="610" y="373" font-size="10" fill="#475569" font-weight="400" text-anchor="middle">100%</text>
+<text x="22" y="131" font-size="12" fill="#172b3e" font-weight="600" text-anchor="start">JSON initiation</text>
+<line x1="190" y1="102" x2="190" y2="114" stroke="#57758c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="198" y="113" font-size="11" fill="#475569" font-weight="400" text-anchor="start">0.0% (0/60; 0/180)</text>
+<rect x="190" y="119" width="420.00" height="15" rx="2" fill="#8494a8"/>
+<text x="618.00" y="131" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">100.0% (60/60)</text>
+<rect x="190" y="137" width="420.00" height="15" rx="2" fill="#176b80"/>
+<text x="618.00" y="149" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">100.0% (180/180)</text>
+<text x="22" y="195" font-size="12" fill="#172b3e" font-weight="600" text-anchor="start">Correct schema</text>
+<line x1="190" y1="166" x2="190" y2="178" stroke="#57758c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="198" y="177" font-size="11" fill="#475569" font-weight="400" text-anchor="start">0.0% (0/60; 0/180)</text>
+<rect x="190" y="183" width="413.00" height="15" rx="2" fill="#8494a8"/>
+<text x="611.00" y="195" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">98.3% (59/60)</text>
+<rect x="190" y="201" width="415.33" height="15" rx="2" fill="#176b80"/>
+<text x="613.33" y="213" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">98.9% (178/180)</text>
+<text x="22" y="259" font-size="12" fill="#172b3e" font-weight="600" text-anchor="start">Recognized code</text>
+<line x1="190" y1="230" x2="190" y2="242" stroke="#57758c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="198" y="241" font-size="11" fill="#475569" font-weight="400" text-anchor="start">0.0% (0/60; 0/180)</text>
+<rect x="190" y="247" width="357.00" height="15" rx="2" fill="#8494a8"/>
+<text x="555.00" y="259" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">85.0% (51/60)</text>
+<rect x="190" y="265" width="371.00" height="15" rx="2" fill="#176b80"/>
+<text x="569.00" y="277" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">88.3% (159/180)</text>
+<text x="22" y="323" font-size="12" fill="#172b3e" font-weight="600" text-anchor="start">Exact classification</text>
+<line x1="190" y1="294" x2="190" y2="306" stroke="#57758c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="198" y="305" font-size="11" fill="#475569" font-weight="400" text-anchor="start">0.0% (0/60; 0/180)</text>
+<rect x="190" y="311" width="231.00" height="15" rx="2" fill="#8494a8"/>
+<text x="429.00" y="323" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">55.0% (33/60)</text>
+<rect x="190" y="329" width="301.00" height="15" rx="2" fill="#176b80"/>
+<text x="499.00" y="341" font-size="11" fill="#172b3e" font-weight="400" text-anchor="start">71.7% (129/180)</text>
+<text x="22" y="399" font-size="11" fill="#475569" font-weight="400" text-anchor="start">Update 0 is zero on all metrics in both splits (0/60 and 0/180).</text>
+<text x="22" y="414" font-size="10" fill="#475569" font-weight="400" text-anchor="start">Zero markers indicate an exact zero, not a positive bar. Six balanced intents.</text>
 </g></svg>
